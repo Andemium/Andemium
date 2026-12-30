@@ -14,6 +14,13 @@
 </p>
 
 <p align="center">
+  <em>«Код — это поэзия, которую читают машины.»</em><br/>
+  <sub>— Не знаю, кто сказал, но звучит красиво XD</sub>
+</p>
+
+<br/>
+
+<p align="center">
   <samp>
     <b>Developer in progress.</b><br/>
     Exploring technology, creating things and learning every day.
